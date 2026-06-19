@@ -13,6 +13,7 @@ business insights using Microsoft Excel.
 - XLOOKUP, VLOOKUP, HLOOKUP
 - SUMIF, COUNTIF, AVERAGEIF, SUMIFS
 - INDEX + MATCH
+- Pivot Tables & Pivot Charts
 - Conditional Formatting
 
 ## 📊 Key Insights
@@ -20,13 +21,13 @@ business insights using Microsoft Excel.
 - High profit margins achieved by top salespersons
 - Credit Card & UPI were most used payment modes
 - Identified High, Medium & Low profit segments
+- Return orders were minimal showing good product quality
 
 ## 📂 Files in this Repository
 | File | Description |
 |------|-------------|
 | sales_data_analysis.xlsx | Main Excel project file |
-| excel_formulas_demo.mp4 | Video walkthrough |
-| dashboard_overview.png | Project screenshot |
+| project_screenshot.png | Project screenshot |
 
 ## 👤 About Me
-Aspiring Data Analyst | Excel | SQL | Power BI
+Aspiring Data Analyst | Excel | Pivot Tables | SQL | Power BI
